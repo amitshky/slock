@@ -1,0 +1,5 @@
+slock
+*.rej
+*.orig
+*.o
+core*
